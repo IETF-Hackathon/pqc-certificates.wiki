@@ -10,5 +10,5 @@ We suggest having the following format of an OID ``x.y.z.A.V.P``, where:
 Example: Let say we have following OID ``1.3.6.1.4.1.2.9.31.3``, then:
 * ``1.3.6.1.4.1.2`` is a common prefix for all PQ schemes (``x.y.z``)
 * ``9`` identifier of PQ scheme (let say Dilithium)
-* ``31` version of a specification (here Dilithium 3.1)
+* ``31`` version of a specification (here Dilithium 3.1)
 * ``3`` parameter set (here, Dilithium 3)
